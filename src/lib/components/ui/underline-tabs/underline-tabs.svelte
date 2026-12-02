@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Tabs as TabsPrimitive } from 'bits-ui';
 	import { cn } from '#lib/utils.ts';
-	import { useUnderlineTabs } from './underline-tabs.svelte.ts';
+	import { useUnderlineTabs } from './underline-tabs-state.svelte.js';
 	import { box } from 'svelte-toolbelt';
 
 	const uid = $props.id();
