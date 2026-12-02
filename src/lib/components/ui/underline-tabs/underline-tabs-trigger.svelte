@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Tabs as TabsPrimitive } from 'bits-ui';
 	import { cn } from '#lib/utils.ts';
-	import { receive, send, useUnderlineTabsTrigger } from './underline-tabs.svelte.ts';
+	import { receive, send, useUnderlineTabsTrigger } from './underline-tabs-state.svelte.js';
 	import { box } from 'svelte-toolbelt';
 
 	let {
